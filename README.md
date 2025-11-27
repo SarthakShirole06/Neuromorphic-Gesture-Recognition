@@ -69,7 +69,7 @@ Neuromorphic-Gesture-Recognition/
 Ensure you have Python 3.10 or 3.11 installed. Clone the repository and install dependencies:
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/Neuromorphic-Gesture-Recognition.git](https://github.com/YOUR_USERNAME/Neuromorphic-Gesture-Recognition.git)
+git clone [https://github.com/SarthakShirole06/Neuromorphic-Gesture-Recognition.git](https://github.com/SarthakShirole06/Neuromorphic-Gesture-Recognition.git)
 cd Neuromorphic-Gesture-Recognition
 pip install -r requirements.txt
 ```
